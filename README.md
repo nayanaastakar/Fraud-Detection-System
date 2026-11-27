@@ -1,46 +1,73 @@
-# Getting Started with Create React App
+# Graph-Based Network Anomaly & Fraud Detection System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An interactive, visual data structures and algorithms (DSA) demonstration platform for detecting financial transaction anomalies and fraud rings using graph theory and network flow analysis.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📸 Screenshots
 
-### `npm start`
+### 1. Interactive Transaction Network Graph
+Interactive circular network visualization powered by Cytoscape.js showing transaction paths, node risk classifications, and real-time algorithm execution.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+![Network Graph Overview](docs/screenshots/fraud_network_overview.png)
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### 2. Algorithm Execution & Anomaly Detection
+Deep dive into graph analytics including Kosaraju's Algorithm (SCC Detection), Breadth-First Search (BFS) reachability, and live Adjacency List inspection.
 
-### `npm test`
+![Fraud Detection Analysis](docs/screenshots/fraud_detection_analysis.png)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🚀 Key Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Interactive Network Visualization**: Real-time rendering of accounts and high-value transactions with zooming, panning, and dynamic node inspection.
+- **Risk Assessment & Color Coding**:
+  - 🟢 **Normal Account**: Low risk or standard transaction patterns.
+  - 🟡 **Medium Risk**: Accounts involved in elevated transfer activities.
+  - 🔴 **High Risk**: Anomaly flag or cyclic money laundering indicator.
+  - 🔵 **Highlighted / Active**: Selected node during path analysis.
+- **Data Structures & Algorithms in Action**:
+  - **Kosaraju's Algorithm**: Detects Strongly Connected Components (SCC) to identify cyclic money laundering loops.
+  - **Breadth-First Search (BFS)**: Explores transaction traversal paths and multi-hop account connections.
+  - **Adjacency List Representation**: Live tabular view of graph edge relationships.
+- **Custom Transaction Input**: Add or remove custom source/target accounts and transaction amounts dynamically.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tech Stack
 
-### `npm run eject`
+- **Frontend**: React.js, Tailwind CSS / Custom Dark Theme
+- **Graph Engine**: Cytoscape.js
+- **Icons**: Lucide React
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+---
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 💻 Getting Started
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### Prerequisites
+- Node.js (v16+ or newer)
+- npm
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+### Installation & Run
 
-## Learn More
+1. Clone the repository:
+   `ash
+   git clone https://github.com/nayanaastakar/Fraud-Detection-System.git
+   cd Fraud-Detection-System
+   `
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+2. Install dependencies:
+   `ash
+   npm install --legacy-peer-deps
+   `
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3. Launch development server:
+   `ash
+   npm start
+   `
+   Open [http://localhost:3000](http://localhost:3000) to view the application in your browser.
+
+4. Build for production:
+   `ash
+   npm run build
+   `
